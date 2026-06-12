@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Browser session (local cookies)
+.browser_profile/
+
+# Debug artifacts
+debug_*.html
+captured_api.jsonl
+explore_*.py
+test_*.py
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Stability run logs (optional local)
+stability_results/

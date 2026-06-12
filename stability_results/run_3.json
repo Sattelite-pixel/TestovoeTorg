@@ -1,0 +1,15 @@
+{
+  "run": 3,
+  "started_at": "2026-06-12T22:43:18+03:00",
+  "success": true,
+  "returncode": 0,
+  "result": {
+    "query": "iphone",
+    "sku": "1185261285",
+    "position": 2,
+    "page": 1,
+    "total_checked": 2,
+    "timestamp": "2026-06-12T22:43:20+03:00"
+  },
+  "stderr": "2026-06-12 22:43:19,334 INFO ozon_position.browser: Warming up Ozon session...\n2026-06-12 22:43:19,764 INFO ozon_position.browser: Session ready: 'OZON маркетплейс – миллионы товаров по выгодным ценам'"
+}

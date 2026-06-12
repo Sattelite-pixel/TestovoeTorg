@@ -22,6 +22,3 @@ test_*.py
 # OS
 .DS_Store
 Thumbs.db
-
-# Stability run logs (optional local)
-stability_results/
